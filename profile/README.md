@@ -13,8 +13,9 @@ Signos seals photos and videos with a cryptographic fingerprint and registers th
 | Repo | What it is |
 |------|------------|
 | [**verify**](https://github.com/Signos-app/verify) | Open-source, client-side verifier. Drop a Signos-sealed file in your browser and watch the four checks run: content hash, timestamp record, human presence, wallet registration. ~3,000 lines of TypeScript, runs entirely in the browser, no backend needed. |
+| [**spec**](https://github.com/Signos-app/spec) | Field reference for the `SIGNOS_SEAL_V2` sealed file format — what data is embedded in a sealed image or video, where to find it in the file, and how to validate it. CC-BY-4.0. |
 
-More repos coming as we publish the file-format spec and reference tools.
+More reference tools and language ports coming.
 
 ## What Signos is
 
